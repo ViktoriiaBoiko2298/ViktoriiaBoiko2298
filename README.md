@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Viktoriia 👋
 
-<!--
-**ViktoriiaBoiko2298/ViktoriiaBoiko2298** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer building AI-assisted applications.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+I focus on:
+- AI-powered web tools
+- React / Next.js applications
+- OpenAI API integration
+- Clean UI & modern frontend
+  
+## Tech Stack
+- HTML / CSS
+- JavaScript
+- React / Next.js
+- OpenAI API
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+Building AI-powered web tools and learning fullstack development.
+
