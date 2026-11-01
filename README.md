@@ -1,87 +1,36 @@
-# Hi, I'm Viktoriia 👋
+# Hi, I'm Viktoriia Boiko
 
-I'm a **Junior AI Product Builder** and **AI-assisted Web Developer** from Ukraine 🇺🇦.
+**Operations specialist building practical automations with AI assistance. Based in Ukraine.**
 
-I build web applications using modern AI development tools such as **Codex, ChatGPT, and Claude**. My focus is creating real products, integrating services, deploying applications, and continuously learning new technologies.
+I have experience coordinating a distributed team, maintaining KPI reports and improving everyday workflows. I use Codex and ChatGPT to help turn operational problems into small tools and integrations.
 
----
+## My current technical level
 
-## 🚀 What I Do
+The code in my projects is generated with AI assistance. I do not yet write HTML, CSS, JavaScript or Python independently. My contribution is defining the task, describing the workflow, checking the result as a user, making small guided changes and connecting services with instructions. I am learning the programming fundamentals behind these tools and looking for a trainee or junior role with mentoring.
 
-- Build AI-powered web applications
-- Develop AI agents and automation tools
-- Deploy projects with Render & GitHub Pages
-- Work with Docker and Supabase
-- Integrate REST APIs
-- Configure Environment Variables
-- Connect custom domains & DNS
-- Configure email services and third-party integrations
-- Manage projects with Git & GitHub
-- Work with Jira
-- Debug and improve AI-generated applications
+## Practical experience
 
----
+- Google Sheets and Excel: reporting, organizing data and consolidating employee results.
+- Google Apps Script: reporting automations built with AI-generated scripts.
+- Make: training workflows connecting Fillout forms, Google Sheets, confirmation emails and Telegram notifications.
+- n8n: currently learning through a clinic-booking agent exercise using Google Sheets and Telegram; this project is still in progress.
+- Codex and ChatGPT: project requirements, code generation and guided troubleshooting.
+- GitHub and Render: experience publishing and configuring AI-assisted projects with guidance.
 
-## 🛠 Tech Stack
+## Selected AI-assisted projects
 
-- AI-assisted Development
-- OpenAI Codex
-- ChatGPT
-- Claude
-- Git & GitHub
-- Docker
-- Supabase
-- Render
-- GitHub Pages
-- REST API
-- JSON
-- Environment Variables
-- Custom Domains & DNS
-- Jira
-- HTML & CSS (Basic)
-- JavaScript / React / Next.js (AI-assisted development)
-- SQL (Basic)
+| Project | What it does |
+| --- | --- |
+| [People Performance Analytics](https://github.com/ViktoriiaBoiko2298/people-performance-analytics) | Imports employee post data from Google Sheets or CSV and stores reporting history. |
+| [Global News Agent](https://github.com/ViktoriiaBoiko2298/global-news-agent) | Aggregates news from RSS and APIs, with search, filters and alerts. |
+| [AI Landing Generator](https://github.com/ViktoriiaBoiko2298/ai-landing-pro) | Generates landing-page structure and copy from a product brief. |
 
----
+These are AI-assisted projects, not evidence of independent proficiency in the programming languages or frameworks used. My role is product requirements, practical workflow setup and checking the generated result.
 
-## 📂 Featured Projects
+[Portfolio](https://viktoriiaboiko2298.github.io/portfolio/)
 
-### 🤖 Global News Agent
-AI-powered news aggregation and analysis platform.
+## Looking for
 
-### 📚 AI Learning Platform
-Interactive educational platform for children preparing for first grade.
+Remote trainee / junior opportunities in **AI automation, integrations, no-code / low-code tools or technical operations**. I am ready to learn through practical tasks and feedback.
 
-### 🌍 AI Landing Builder
-Landing page generator powered by AI.
-
-### 📊 Performance Analytics
-Analytics dashboard for tracking performance and productivity.
-
----
-
-## 🌐 Portfolio
-
-👉 **https://viktoriiaboiko2298.github.io/portfolio/**
-
----
-
-## 🎯 Currently
-
-I'm looking for a **remote Junior AI Developer / AI Product Builder** position.
-
-I'm especially interested in:
-
-- AI Product Development
-- AI Automation
-- AI Integrations
-- No-Code / Low-Code Development
-- AI Startups
-
-My English is currently around **A2**, and I'm actively improving it every day.
-
----
-
-## 📫 Contact
-
-Telegram: **@XVII1797**
+Languages: Ukrainian and Russian; English A2. I prefer written communication.
